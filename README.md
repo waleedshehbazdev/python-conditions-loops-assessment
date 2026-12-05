@@ -273,9 +273,9 @@ Update the following details before publishing the repository:
 
 | Field | Details |
 |---|---|
-| GitHub Username | `YOUR_GITHUB_USERNAME` |
+| GitHub Username | `waleedshehbazdev` |
 | GitHub Repository | `python-conditions-loops-assessment` |
-| Developer Email | `YOUR_EMAIL_ADDRESS` |
+| Developer Email | `waleedshehbazdev@gmail.com` |
 
 **GitHub profile:** `https://github.com/YOUR_GITHUB_USERNAME`
 
